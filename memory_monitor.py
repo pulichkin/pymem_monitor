@@ -16,7 +16,8 @@ DEBUG_MODE = True
 TRACK_MEMORY = True
 
 # Подключение к Python C API
-pythonapi = ctypes.PyDLL(None)
+pythonapi = ctypes.pythonapi
+
 
 # Структуры из Python C API
 class PyObject(ctypes.Structure):
